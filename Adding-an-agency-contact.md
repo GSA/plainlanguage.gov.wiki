@@ -40,3 +40,5 @@ Lastly, all field expect `department` are optional, so you can omit any fields t
   website: http://www.department.gov/path/to/directory
   contacts: generic.email@department.gov
 ```
+
+**Note:** The agency contact list will be sorted in alphabetical order automatically when rendered on the page, so the order of contacts in the `_data/contacts.yml` file is not important.
