@@ -38,3 +38,21 @@ To make a single side by side comparison of two small to medium sized examples u
 * It is important to make sure that `{: .example-side-by-side}` is added immediately after the list. There cannot be any line breaks otherwise the CSS class will not be applied to the list properly.
 * This style will only work properly with a two item list, do not use with a list containing more that two items.
 * Please note that all  of the content within each list item is indented by two spaces, and the final `{: .example-side-by-side}` is not.
+
+## Standalone example
+Sometimes examples don't follow a Before and After syntax, they can be sometimes be standalone snippets to help demonstrate a specific writing guideline. To setup a standalone example, use the following markdown syntax:
+
+```
+<div class="example-container">
+
+### Qualifications of permittees and lessees
+
+- Who may hold leases and permits?
+- Can foreign citizens hold permits or leases?
+- How do I file evidence of my qualifications?
+- Can I amend my qualifications statement?
+
+</div>
+```
+* Do not indent the content within the `<div>` tags.
+* Normal Markdown formatting can be used within the `<div>` tags
