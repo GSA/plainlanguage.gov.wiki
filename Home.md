@@ -6,7 +6,8 @@ Welcome to the plainlanguage.gov wiki!
 
 ## Site documentation
 
-* 
+* [[Add an agency contact | add-an-agency-contact]]
+* [[Add inline examples | add-inline-examples]]
 
 ## Further reading
 
