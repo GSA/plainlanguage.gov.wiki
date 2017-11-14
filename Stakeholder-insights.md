@@ -27,8 +27,8 @@
 
 * Expand our reach and amplify our message
 * Increase the number of active training and website volunteers
-  - Outreach campaign to top writers in goverment
-  - Advanced-level classes or exercises
+  - Reach out to top writers in government
+  - Develop advanced-level classes or exercises
 * Encourage members to advocate for change
 * Improve government communications and better inform the public
 * Improve resources section
