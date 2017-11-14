@@ -1,6 +1,7 @@
 ## Research documentation
 
-* 
+* [[Stakeholder insights]]
+* [[User insights]]
 
 ## Site documentation
 
