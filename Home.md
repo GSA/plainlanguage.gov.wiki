@@ -20,5 +20,5 @@ Welcome to the plainlanguage.gov wiki!
 - [Instructional demos](https://federalist-docs.18f.gov/pages/using-federalist/instructional-demos/)
 
 [Markdown](https://daringfireball.net/projects/markdown/syntax): plain text formatting language
-- [GitHub Help: Basic Writing and Formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
-- [GitHub Guides: Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+- [Basic writing and formatting](https://help.github.com/articles/basic-writing-and-formatting-syntax/), GitHub Help
+- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/), GitHub Guides
