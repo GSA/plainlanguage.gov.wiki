@@ -2,7 +2,8 @@ Welcome to the plainlanguage.gov wiki!
 
 ## Research documentation
 
-* 
+* [[Stakeholder insights]]
+* [[User insights]]
 
 ## Site documentation
 
