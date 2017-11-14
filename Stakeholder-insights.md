@@ -1,5 +1,15 @@
 ## Key quotes
 
+> "Everybody in the federal government should know about plainlanguage.gov."
+
+> "We don’t want it to be totally different from everything else, but we do want it to be different enough from DigitalGov to not feel like GSA."
+
+> "99% of the time, [training] requests are from people who are writers by necessity."
+
+> "There’s always an underlying irritant like the sand in the oyster shell that has led them to find whatever help they can."
+
+> "We need a large amount of fresh site content."
+
 ## Needs
 
 * Replace database for training requests
