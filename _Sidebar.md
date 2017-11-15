@@ -10,3 +10,4 @@
 * [[Post a sitewide notification]]
 * [[Update homepage event]]
 * [[Social media and logo assets]]
+* [[Training request form | training-request-form]]
