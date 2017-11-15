@@ -22,4 +22,4 @@
 
 ## Potential outcomes
 
-[Download the User insights presentation](files/Usability-Sprint-1.pdf) (pdf)
+[User Insights](files/Usability-Sprint-1.pdf) (PDF)
