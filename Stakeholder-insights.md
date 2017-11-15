@@ -34,3 +34,5 @@
 * Improve resources section
   - Update and add checklists or one-pagers
   - Include more links to and from DigitalGov for tutorials, articles, videos, etc.
+
+[Download the Stakeholder insights presentation]('files/plainlanguage.gov-design-workshop.pdf') (pdf)
