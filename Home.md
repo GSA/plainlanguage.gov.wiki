@@ -12,6 +12,7 @@ Welcome to the plainlanguage.gov wiki!
 * [[Post a sitewide notification | post-a-sitewide-notification]]
 * [[Update homepage event | update-homepage-event]]
 * [[Social media and logo assets | social-media-and-logo-assets]]
+* [[Training request form | training-request-form]]
 
 ## Further reading
 
