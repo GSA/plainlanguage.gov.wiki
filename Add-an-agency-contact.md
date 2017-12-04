@@ -23,7 +23,7 @@ More than one official or contact can be added by using the following format:
       email: email.name@department.gov
       title: Plain Writing Coordinator
     - name: Another Name
-      email: another.name@usaid.gov
+      email: another.name@department.gov
       title: Plain Writing Coordinator
 ```
 
