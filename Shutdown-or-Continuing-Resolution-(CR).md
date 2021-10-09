@@ -1,0 +1,1 @@
+Change the Information Status banner to read: If the federal government shuts down, we will not respond to email or to training requests.
